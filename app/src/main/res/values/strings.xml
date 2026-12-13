@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sukhan Build Test</string>
+    <string name="test_heading">السلام علیکم! Sukhan Studio Build Test</string>
+    <string name="test_subtitle">اگر آپ یہ اسکرین اپنے Redmi 12 پر دیکھ رہے ہیں تو GitHub Actions APK Build کامیاب رہا۔</string>
+    <string name="test_button">تصدیق کریں • Test Click</string>
+    <string name="test_clicked">کامیاب! بٹن اور آف لائن ایپ بالکل درست کام کر رہی ہے۔</string>
+</resources>
